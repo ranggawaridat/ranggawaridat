@@ -35,7 +35,7 @@ I build in **Go**, ship with containers, and treat every service like a small wo
   <img src="https://img.shields.io/badge/Docker_Compose-0d0f16?style=flat-square&logo=docker&logoColor=c9a45c" alt="Docker Compose" />
   <img src="https://img.shields.io/badge/PostgreSQL-0d0f16?style=flat-square&logo=postgresql&logoColor=c9a45c" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Redis-0d0f16?style=flat-square&logo=redis&logoColor=c9a45c" alt="Redis" />
-  <img src="https://img.shields.io/badge/NATS-0d0f16?style=flat-square&logo=natsdotio&logoColor=c9a45c" alt="NATS" />
+  <img src="https://img.shields.io/badge/RabbitMQ-0d0f16?style=flat-square&logo=rabbitmq&logoColor=c9a45c" alt="RabbitMQ" />
   <img src="https://img.shields.io/badge/Caddy-0d0f16?style=flat-square&logo=caddy&logoColor=c9a45c" alt="Caddy" />
   <img src="https://img.shields.io/badge/Ansible-0d0f16?style=flat-square&logo=ansible&logoColor=c9a45c" alt="Ansible" />
 </p>
