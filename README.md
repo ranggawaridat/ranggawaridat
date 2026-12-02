@@ -28,9 +28,3 @@ Interested in backend architecture, distributed systems, and the principles that
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ranggawaridat&hide_border=true&background=0d0f16&ring=c9a45c&fire=c9a45c&currStreakLabel=c9a45c&sideLabels=9aa0b4&dates=6f7488&currStreakNum=e6cd9a&sideNums=e6cd9a&stroke=1c1f2a" alt="GitHub streak" />
 </p>
-
-<br/>
-
-<div align="center">
-
-<img src="./assets/divider.svg" alt="" width="65%" />
