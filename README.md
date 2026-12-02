@@ -17,7 +17,6 @@
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
-## I · The Craft
 
 Backend engineer from Indonesia, drawn to the quiet parts of software — queues, caches, migrations, and the moment a system still holds under load.
 
@@ -27,7 +26,6 @@ I build in **Go**, ship with containers, and treat every service like a small wo
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
-## II · The Arsenal
 
 <p align="center">
   <img src="https://img.shields.io/badge/Go-0d0f16?style=flat-square&logo=go&logoColor=c9a45c" alt="Go" />
@@ -83,12 +81,3 @@ No shortcuts. Just reps, notes, and the occasional 2 a.m. breakthrough.
 <div align="center">
 
 <img src="./assets/divider.svg" alt="" width="65%" />
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-          srcset="assets/bonsai-dark.svg" />
-  <img src="assets/bonsai-light.svg" width="600"
-       alt="My GitHub bonsai" />
-</picture>
