@@ -1,20 +1,14 @@
 <div align="center">
 <img src="./assets/banner.svg" alt="Rangga Waridat — Backend Engineer" width="100%" />
 <br/>
-<a href="https://github.com/ranggawaridat"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=400&size=15&pause=1400&color=C9A45C&center=true&vCenter=true&width=580&height=30&lines=Forging+backends+in+Go.;Distributed+systems%2C+one+failure+at+a+time.;Quiet+systems.+Honest+logs.;Learning+out+loud%2C+shipping+in+small+steps." alt="Typing SVG" /></a>
-<br/>
-<a href="https://ranggawaridat.github.io"><img src="https://img.shields.io/badge/Profile-ranggawaridat.github.io-0d0f16?style=flat-square&logo=googlechrome&logoColor=c9a45c" alt="Portfolio" /></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/ranggawaridat"><img src="https://img.shields.io/badge/GitHub-ranggawaridat-0d0f16?style=flat-square&logo=github&logoColor=c9a45c" alt="GitHub" /></a>
-</div>
-
-<br/>
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
-Backend engineer from Indonesia, drawn to the quiet parts of software — queues, caches, migrations, and the moment a system still holds under load.
+Building with Go. Thinking in systems. Growing through failures.
 
-I build in **Go**, ship with containers, and treat every service like a small world: clear boundaries, honest logs, no unnecessary magic.
+Interested in backend architecture, distributed systems, and the principles that make software reliable.
 
-> *Currently focused on scalable backend services and the failure modes of distributed systems.*
+> A good system is not defined by how much it can do, but by how gracefully it handles what it cannot.
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
