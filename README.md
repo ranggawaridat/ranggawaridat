@@ -20,8 +20,10 @@ Interested in backend architecture, distributed systems, and the principles that
   <img src="https://img.shields.io/badge/Redis-0d0f16?style=flat-square&logo=redis&logoColor=c9a45c" alt="Redis" />
   <img src="https://img.shields.io/badge/RabbitMQ-0d0f16?style=flat-square&logo=rabbitmq&logoColor=c9a45c" alt="RabbitMQ" />
   <img src="https://img.shields.io/badge/Caddy-0d0f16?style=flat-square&logo=caddy&logoColor=c9a45c" alt="Caddy" />
+<!--
   <img src="https://img.shields.io/badge/Ansible-0d0f16?style=flat-square&logo=ansible&logoColor=c9a45c" alt="Ansible" />
-</p>
+</p> 
+-->
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
